@@ -1,0 +1,1 @@
+[{"uid":"562635485b443633","name":"visual testing on orangeHRM - Login Page","time":{"start":1798593607273,"stop":1798593609683,"duration":2410},"status":"failed","severity":"normal"},{"uid":"ad8505185892887","name":"TC_01-DEF-Email","time":{"start":1798593607289,"stop":1798593607418,"duration":129},"status":"failed","severity":"normal"}]

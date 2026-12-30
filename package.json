@@ -1,0 +1,24 @@
+{
+  "name": "rahuls",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression":"npx playwright test",
+    "sanity":"npx playwright test --grep @sanity",
+    "E2E":"npx playwright test --grep @E2E"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure-playwright": "^3.17.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
